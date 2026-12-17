@@ -83,10 +83,54 @@ ul.task-list li input[type="checkbox"] {
 <section id="question-1" class="level2">
 <h2 class="anchored" data-anchor-id="question-1">Question 1</h2>
 <p>Is there a relationship between the distance (in miles) someone travels in a taxi and if they tip or not?</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
 </section>
 <section id="question-2" class="level2">
 <h2 class="anchored" data-anchor-id="question-2">Question 2</h2>
 <p>Do taxi passengers tend to tip more for the company Chicago Independents than the other companies?</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>Rows: 10,000
+Columns: 7
+$ tip      &lt;fct&gt; yes, yes, yes, yes, yes, yes, yes, yes, yes, yes, yes, yes, y…
+$ distance &lt;dbl&gt; 17.19, 0.88, 18.11, 20.70, 12.23, 0.94, 17.47, 17.67, 1.85, 1…
+$ company  &lt;fct&gt; Chicago Independents, City Service, other, Chicago Independen…
+$ local    &lt;fct&gt; no, yes, no, no, no, yes, no, no, no, no, no, no, no, yes, no…
+$ dow      &lt;fct&gt; Thu, Thu, Mon, Mon, Sun, Sat, Fri, Sun, Fri, Tue, Tue, Sun, W…
+$ month    &lt;fct&gt; Feb, Mar, Feb, Apr, Mar, Apr, Mar, Jan, Apr, Mar, Mar, Apr, A…
+$ hour     &lt;int&gt; 16, 8, 18, 8, 21, 23, 12, 6, 12, 14, 18, 11, 12, 19, 17, 13, …</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 4 × 4
+# Groups:   company_group [2]
+  company_group        tip       n percentage
+  &lt;chr&gt;                &lt;fct&gt; &lt;int&gt;      &lt;dbl&gt;
+1 Chicago Independents yes     741      94.9 
+2 Chicago Independents no       40       5.12
+3 Other Companies      yes    8468      91.9 
+4 Other Companies      no      751       8.15</code></pre>
+</div>
+</div>
+<p>94.9% of people who use Chicago Independents taxis tip the drivers, compared to the 91.9% of people who use other companies and tip. But this is not a substantial increase in percentage of people, and hence no conclusion can be drawn.</p>
 </section>
 <section id="your-own-question" class="level2">
 <h2 class="anchored" data-anchor-id="your-own-question">Your own question</h2>
