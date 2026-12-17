@@ -6,6 +6,7 @@ echo: false
 bibliography: references.bib
 editor_options: 
   chunk_output_type: console
+fig-asp: 0.5
 ---
 
 ## Packages
@@ -24,8 +25,9 @@ Is there a relationship between the distance (in miles) someone travels in a tax
 
 ```{r}
 
-ggplot(taxi, aes(y=distance, x=tip))+
-  geom_boxplot()
+ggplot(taxi, aes(y=distance, x=tip, color = tip))+
+  geom_boxplot()+
+  labs(title = "")
 ```
 
 ## Question 2
