@@ -6,7 +6,7 @@ echo: false
 bibliography: references.bib
 ---
 
-## Packages 
+## Packages
 
 ```{r}
 #| warning: false
@@ -18,10 +18,10 @@ library(scales)
 
 ## Question 1
 
+Is there a relationship between the distance (in miles) someone travels in a taxi and if they tip or not?
 
-## Question 2 
+## Question 2
 
+Do taxi passengers tend to tip more for the company Chicago Independents than the other companies?
 
-## Your own question 
-
-
+## Your own question
